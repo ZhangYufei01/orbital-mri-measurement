@@ -7,8 +7,8 @@ This repository contains code for automated orbital measurements. Use is limited
 | Directory | Scripts | Measurements |
 | --- | --- | --- |
 | T1WI | T1.py | Automated proptosis measurements using left- and right-eye reference slices |
-| Dixon_in_phase_T2WI | T2.py, ratio.py | Long-axis length, short-axis length, cross-sectional area, and normalized signal intensity (nSI) |
-| 3D_T2WI | 3D.py | Bilateral voxel counts and structural volumes |
+| T2WI | T2.py, ratio.py | Long-axis length, short-axis length, cross-sectional area, and normalized signal intensity (nSI) |
+| 3D bSSFP | 3D.py | Bilateral voxel counts and structural volumes |
 
 ## Installation and Usage
 

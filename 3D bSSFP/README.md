@@ -1,11 +1,11 @@
-# 3D T2WI
+# 3D bSSFP
 
 ## Usage
 
 Run from the repository root:
 
 ```text
-python 3D_T2WI/3D.py -i data/3D_T2WI/masks -o results/3D_T2WI -w 1
+python "3D bSSFP/3D.py" -i "data/3D bSSFP/masks" -o "results/3D bSSFP" -w 1
 ```
 
 Input: three-dimensional segmentation masks. Default labels are `1` inferior rectus, `2` medial rectus, `3` superior rectus, `4` lateral rectus, `5` fat, `6` lacrimal gland, `7` optic nerve, and `8` eyeball. Background is `0`. Other positive labels are also measured when present.

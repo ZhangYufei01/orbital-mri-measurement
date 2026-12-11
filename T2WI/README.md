@@ -1,11 +1,11 @@
-# Dixon in-phase T2WI
+# T2WI
 
 Run all commands from the repository root. `-w` sets the worker count.
 
 ## Morphology
 
 ```text
-python Dixon_in_phase_T2WI/T2.py -i data/T2WI/masks -o results/T2WI -w 1
+python T2WI/T2.py -i data/T2WI/masks -o results/T2WI -w 1
 ```
 
 Input: segmentation masks with labels `1` inferior rectus, `2` medial rectus, `3` superior rectus, `4` lateral rectus, `6` lacrimal gland, and `8` eyeball. Background is `0`. Use `-e` and `-l` to change the eyeball and lacrimal labels.
@@ -17,7 +17,7 @@ Main fields: `long_axis_mm`, `short_axis_mm`, and `area_mm2`. Area is the region
 ## Normalized Signal Intensity (nSI)
 
 ```text
-python Dixon_in_phase_T2WI/ratio.py -i data/T2WI/images -s data/T2WI/masks -o results/T2WI -w 1
+python T2WI/ratio.py -i data/T2WI/images -s data/T2WI/masks -o results/T2WI -w 1
 ```
 
 Input: MRI images and masks on the same voxel grid. Label `9` is the white-matter reference; change it with `-r`. Images named `case001.nii.gz` or `case001_0000.nii.gz` match `case001.nii.gz` masks. Avoid additional periods in case names; unmatched files are skipped.

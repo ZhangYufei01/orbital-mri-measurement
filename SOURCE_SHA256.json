@@ -7,15 +7,15 @@
       "sha256": "c14e8bc4f3dd2997a9f0d3f48bbb0b7dbbf084afb69140165cfad5bd800463f3"
     },
     {
-      "file": "Dixon_in_phase_T2WI/T2.py",
+      "file": "T2WI/T2.py",
       "sha256": "a35b1a8697d1d24bcc1a829c0ff4844eb158d39a4414f4f5826e42d32578b8ef"
     },
     {
-      "file": "Dixon_in_phase_T2WI/ratio.py",
+      "file": "T2WI/ratio.py",
       "sha256": "4b11104c118c85620df20c45c79a813e77e1f1cd67626a8cd460e860f409458a"
     },
     {
-      "file": "3D_T2WI/3D.py",
+      "file": "3D bSSFP/3D.py",
       "sha256": "c46e6af50129a818dc9819591303d191816364f812b0cef6833d3ee99e5be658"
     }
   ]

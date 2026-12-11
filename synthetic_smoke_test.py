@@ -73,7 +73,7 @@ def main():
         img = np.full(seg.shape, 100, dtype=np.float32)
         img[seg == 9] = 50
         save_volume(base / 'img', img)
-        run('Dixon_in_phase_T2WI/T2.py', '-i', base / 'seg',
+        run('T2WI/T2.py', '-i', base / 'seg',
             '-o', base / 'out_t2', '-w', 1)
         row = read(base / 'out_t2/T2_analysis_report.json')['results'][0]
         assert row['status'] == 'success', row
@@ -85,7 +85,7 @@ def main():
                 assert metric['area_mm2'] == 10.5
                 assert metric['long_axis_mm'] == 3.0
                 assert metric['short_axis_mm'] == 2.5
-        run('Dixon_in_phase_T2WI/ratio.py', '-i', base / 'img', '-s', base / 'seg',
+        run('T2WI/ratio.py', '-i', base / 'img', '-s', base / 'seg',
             '-o', base / 'out_ratio', '-w', 1)
         row = read(base / 'out_ratio/ratio_report.json')[0]
         assert row['status'] == 'success', row
@@ -95,7 +95,7 @@ def main():
             assert len(ratios) == 10, ratios
             assert all(value == 2.0 for value in ratios.values())
 
-        run('3D_T2WI/3D.py', '-i', base / 'seg', '-o', base / 'out_3d', '-w', 1)
+        run('3D bSSFP/3D.py', '-i', base / 'seg', '-o', base / 'out_3d', '-w', 1)
         row = read(base / 'out_3d/volume_report_bilateral.json')['file_results'][0]
         assert row['status'] == 'success', row
         assert all(s['label_id'] != 8 for s in row['label_stats'])
