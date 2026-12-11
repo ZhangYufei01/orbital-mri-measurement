@@ -1,0 +1,49 @@
+NON-COMMERCIAL RESEARCH LICENSE
+Version 1.0
+
+1. Permission
+Permission is granted to use, copy, run, and modify the original code in
+this repository solely for non-commercial research, teaching, and
+reproduction of published research results. Redistribution for those
+purposes is permitted only with this license retained. Modified versions
+must clearly identify that modifications were made.
+
+2. Commercial use
+Commercial use is not permitted without separate prior written permission
+from the relevant rights holder. This includes selling or licensing the
+code for a fee, incorporating it into commercial products, providing paid
+services based on it, or using it primarily for commercial advantage or
+monetary compensation. If the intended use is unclear, obtain written
+permission before proceeding. Permission may be requested through a
+repository issue without posting confidential information.
+
+3. Notices and third-party materials
+Retain this license and any existing attribution or copyright notices in
+copies or redistributions. This license does not replace the licenses of
+third-party dependencies or materials and grants no rights beyond those
+the licensor is entitled to grant. It does not restrict rights independently
+granted under GitHub's applicable terms for viewing and forking a public
+repository, or rights that cannot be restricted by applicable law.
+
+4. Research use only
+The code is provided for research and teaching, not for clinical diagnosis,
+treatment decisions, or use as a medical device. Users are responsible for
+validating inputs, results, and suitability for their research.
+
+5. Disclaimer
+THE CODE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+AND NONINFRINGEMENT. TO THE EXTENT PERMITTED BY APPLICABLE LAW, THE
+RIGHTS HOLDERS AND CONTRIBUTORS ARE NOT LIABLE FOR CLAIMS, DAMAGES,
+OR OTHER LIABILITY ARISING FROM THE CODE OR ITS USE.
+
+6. Reserved rights
+All rights not expressly granted are reserved. This is a source-available,
+non-commercial license, not an OSI-approved open-source license.
+
+Chinese summary (the English terms above govern):
+本代码仅授权用于非商业科研、教学及论文复现，允许为上述目的运行、
+复制和修改。未经相关权利人另行书面许可，不得用于商业产品、收费
+服务或其他商业用途。使用或再分发时须保留本许可及已有署名和版权
+声明，修改版本须注明修改。第三方材料仍遵循其原许可证。代码按
+现状提供，不提供保证，仅供科研和教学，不用于临床诊断或治疗决策。
