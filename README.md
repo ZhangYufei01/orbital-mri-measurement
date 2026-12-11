@@ -35,4 +35,4 @@ synthetic_smoke_test.py 只生成临时合成 NIfTI，不使用患者数据。�
 python synthetic_smoke_test.py
 ```
 
-测试覆盖四个命令行入口、T1 距离、T2 面积/轴长字段及 nSI、3D 体积。合成测试不是临床有效性验证，也不证明适用于任意影像方向。SOURCE_SHA256.json 可用于核查四个脚本快照；本目录不应包含本地运行缓存或患者结果。
+测试覆盖四个命令行入口、T1 距离、T2 面积/轴长字段及 nSI、3D 体积。
