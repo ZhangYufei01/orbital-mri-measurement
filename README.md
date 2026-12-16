@@ -12,7 +12,7 @@ This repository contains code for automated orbital measurements. Use is limited
 
 ## Acknowledgments
 
-We thank [@guest0417](https://github.com/guest0417) for sharing earlier code and for helping us develop the [T2WI measurement scripts](T2WI/README.md). Our [T1WI proptosis measurement](T1WI/README.md) draws on that earlier code to locate the anterior points of the globes and zygomatic bones and measure the perpendicular distance from each globe's anterior point to the interzygomatic line.
+We thank [@guest0417](https://github.com/guest0417) for sharing earlier code and for helping us develop the [T2WI measurement scripts](https://github.com/ZhangYufei01/orbital-mri-measurement/blob/main/T2WI/README.md) and [T1WI proptosis measurement](https://github.com/ZhangYufei01/orbital-mri-measurement/blob/main/T1WI/README.md).
 
 ## Method References
 
