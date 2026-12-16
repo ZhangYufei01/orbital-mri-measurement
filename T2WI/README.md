@@ -4,6 +4,10 @@ Run all commands from the repository root. `-w` sets the worker count.
 
 ## Morphology
 
+The script estimates the principal directions of each region by applying principal component analysis (PCA) to its pixel coordinates. It computes these directions by singular value decomposition (SVD) of the centered coordinate matrix ([Jolliffe and Cadima, 2016, Section 2](https://doi.org/10.1098/rsta.2015.0202)).
+
+The long diameter is the projection span along the first principal direction. To measure the short diameter, the script scans narrow strips along the long axis and takes the maximum perpendicular span within a strip. If no positive local span is found, it uses the perpendicular projection span of the whole region.
+
 ```text
 python T2WI/T2.py -i data/T2WI/masks -o results/T2WI -w 1
 ```

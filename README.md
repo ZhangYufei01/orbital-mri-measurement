@@ -14,6 +14,11 @@ This repository contains code for automated orbital measurements. Use is limited
 
 We thank [@guest0417](https://github.com/guest0417) for the earlier code on which we based parts of our automated measurement workflow. In particular, our [T1WI proptosis measurement](T1WI/README.md) draws on that code to locate the anterior points of the globes and zygomatic bones and measure the perpendicular distance from each globe's anterior point to the interzygomatic line.
 
+## Method References
+
+- **[T1WI](T1WI/README.md) · Interzygomatic reference line for proptosis.** Çakmak Aİ, Burakgazi G. [Determination of Systemic and Local Causes of Orbital Proptosis Diagnosed by Neuroradiological Modalities](https://doi.org/10.37845/ret.vit.2022.31.42). *Retina-Vitreus*. 2022;31:243–250. See [Figure 1](https://dergisi.org/retinavitreus/pdf.php?id=2136&l=en#page=2).
+- **[T2WI](T2WI/README.md) · Principal component analysis (PCA) via singular value decomposition (SVD).** Jolliffe IT, Cadima J. [Principal component analysis: a review and recent developments](https://doi.org/10.1098/rsta.2015.0202). *Philosophical Transactions of the Royal Society A*. 2016;374:20150202.
+
 ## Installation and Usage
 
 Create a separate Python 3.10 environment, then run the following command from the repository root:
