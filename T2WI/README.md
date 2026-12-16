@@ -1,5 +1,7 @@
 # T2WI
 
+We thank [@guest0417](https://github.com/guest0417) for helping us develop the T2WI measurement code.
+
 Run all commands from the repository root. `-w` sets the worker count.
 
 ## Morphology
