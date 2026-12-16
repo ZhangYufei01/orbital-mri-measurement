@@ -10,6 +10,10 @@ This repository contains code for automated orbital measurements. Use is limited
 | T2WI | T2.py, ratio.py | Long-axis length, short-axis length, cross-sectional area, and normalized signal intensity (nSI) |
 | 3D bSSFP | 3D.py | Bilateral voxel counts and structural volumes |
 
+## Acknowledgments
+
+We thank [@guest0417](https://github.com/guest0417) for the earlier code on which we based parts of our automated measurement workflow. In particular, our [T1WI proptosis measurement](T1WI/README.md) draws on that code to locate the anterior points of the globes and zygomatic bones and measure the perpendicular distance from each globe's anterior point to the interzygomatic line.
+
 ## Installation and Usage
 
 Create a separate Python 3.10 environment, then run the following command from the repository root:

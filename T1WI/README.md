@@ -1,5 +1,7 @@
 # T1WI
 
+The landmark detection and point-to-line distance calculations in [T1.py](T1.py) are based on earlier code by [@guest0417](https://github.com/guest0417).
+
 ## Usage
 
 Run from the repository root:
